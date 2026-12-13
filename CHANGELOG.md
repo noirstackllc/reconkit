@@ -4,10 +4,21 @@ All notable changes to this project will be documented in this file.
 
 Format: loosely based on *Keep a Changelog*. Versioning: SemVer where practical.
 
+## [0.2.3] - 2026-12-13
+
+### Changed
+- Added absolute GitHub License/Notice links and PyPI project URLs.
+
+## [0.2.2] - 2026-12-13
+
+### Changed
+- Updated proprietary license ownership to Hira Barton and Noir Stack LLC.
+- Added PyPI project and repository links and corrected license metadata.
+
 ## [0.2.1] - 2026-11-04
 
 ### Changed
-- Replaced the MIT license with Noir Stack LLC's Proprietary Software License — Free Use, No Modification.
+- Replaced the MIT license with the Proprietary Software License - Free Use, No Modification.
 
 ## [0.2.0] - 2026-11-04
 

@@ -1,5 +1,7 @@
 # ReconKit
 
+[![PyPI](https://img.shields.io/pypi/v/reconkit)](https://pypi.org/project/reconkit/) [![GitHub](https://img.shields.io/badge/source-GitHub-181717)](https://github.com/noirstackllc/reconkit)
+
 ReconKit is a small Python toolkit for preserving authorized web observations and local file findings as reviewable evidence records. It is a collection layer, not a scanner, case-management system, or source of truth.
 
 It complements reconnaissance tools such as SpiderFoot and BBOT, web archiving tools such as Webrecorder, and case-management platforms such as DFIR-IRIS. ReconKit focuses on the handoff between collection and review: what was collected, where it came from, what redirects occurred, what limits apply, and whether exported files have changed.
@@ -97,11 +99,16 @@ twine check dist/*
 
 PyPI publication is automated by GitHub Actions. After updating the version in
 `pyproject.toml` and the changelog, push the matching annotated tag (for example,
-`v0.3.0`). The workflow verifies that the tag and package version match, builds
+`v0.2.2`). The workflow verifies that the tag and package version match, builds
 the distributions, validates them with Twine, and publishes using the repository's
 `PYPI_API_TOKEN` Actions secret. Ordinary branch pushes never publish a release.
 
 ## License
 
-Copyright © 2026 Noir Stack LLC. Licensed under the
-[Proprietary Software License — Free Use, No Modification](LICENSE).
+Copyright © 2026 Hira Barton and Noir Stack LLC. Licensed under the
+[Proprietary Software License - Free Use, No Modification](https://github.com/noirstackllc/reconkit/blob/main/LICENSE).
+
+## Notice
+
+Copyright (c) 2026 Hira Barton and Noir Stack LLC. All rights reserved. See
+[NOTICE](https://github.com/noirstackllc/reconkit/blob/main/NOTICE).
