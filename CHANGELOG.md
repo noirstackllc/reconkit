@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 Format: loosely based on *Keep a Changelog*. Versioning: SemVer where practical.
 
+## [0.2.4] - 2026-12-13
+
+### Changed
+- Added the public GitLab mirror project link.
+
 ## [0.2.3] - 2026-12-13
 
 ### Changed
